@@ -7,18 +7,11 @@ nav_order: 2
 horizontal: false
 ---
 
-I direct the D<font size="2px">S</font><sup>2</sup> Research Lab. 
-The mission of the D<font size="2px">S</font><sup>2</sup> Lab is to
-enable efficient and flexible (i.e., ease-of-use,
-ease-of-programming, and ease-of-deployment) systems for the growing
-data demands of modern applications running on existing as well as
-emerging computing platforms such as serverless platforms.
+I direct the AXIS Research Lab, where we build systems and
+infrastructure that make AI applications more resource-efficient.
 
-My research is driven by the complexities of modern
-computing-intensive and data-intensive systems, and the need for more efficient
-and more easy-to-use approaches to manage such complexities.  You can visit
-the AXIS Lab website using the
-button below for more information.
+You can visit the AXIS Lab website using the button below for more
+information.
 
 <style>
 
