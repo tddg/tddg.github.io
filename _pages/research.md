@@ -17,7 +17,7 @@ emerging computing platforms such as serverless platforms.
 My research is driven by the complexities of modern
 computing-intensive and data-intensive systems, and the need for more efficient
 and more easy-to-use approaches to manage such complexities.  You can visit
-the D<font size="2px">S</font><sup>2</sup> Lab website using the
+the AXIS Lab website using the
 button below for more information.
 
 <style>
@@ -59,6 +59,6 @@ button below for more information.
 
 <div class="text-center">
 <a href="https://ds2-lab.github.io" class="button-13">
-  Visit the D<font size="3px">S</font><sup>2</sup> Lab
+  Visit the AXIS Lab
 </a>
 </div>
