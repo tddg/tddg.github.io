@@ -64,6 +64,7 @@ for details.
 Most of my projects are open-source and available on our group's [GitHub page](https://github.com/ds2-lab){:target="\_blank"}.
  
 * **Storage Systems for AI:**  
+  * [QHub preprint](https://arxiv.org/abs/2612.29813){:target="\_blank"}
   * [AI-gen content modeling preprint](https://arxiv.org/abs/2609.30448){:target="\_blank"}
   * [LatentStore preprint [NSDI'27]](https://arxiv.org/abs/2605.19385){:target="\_blank"}
   * [TensorDex [SOSP'26]](https://dl.acm.org/doi/10.1145/3830418.3843872){:target="\_blank"}: [[GitHub](https://github.com/ds2-lab/TensorDex){:target="\_blank"}]
