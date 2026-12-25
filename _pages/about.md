@@ -74,6 +74,7 @@ Most of my projects are open-source and available on our group's [GitHub page](h
 
 
 * **AI Compute and Resource Allocation:** 
+  * [RSI-Scale preprint](https://arxiv.org/abs/2612.40527){:target="\_blank"}
   * [LooseLeaf preprint](https://arxiv.org/abs/2610.33275){:target="\_blank"}
   * [C2CServe preprint](https://arxiv.org/abs/2605.19481){:target="\_blank"} 
   * [ZeRO-Prefill preprint [NSDI'27]](https://arxiv.org/abs/2605.02960){:target="\_blank"} 
